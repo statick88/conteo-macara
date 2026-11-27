@@ -1,0 +1,463 @@
+{
+  "process": "140",
+  "province": "11",
+  "canton": "325",
+  "checkedOn": "2026-11-24",
+  "mayor": [
+    {
+      "id": "11065",
+      "list": "1-4-20-61",
+      "party": "ORGULLOSAMENTE LOJANOS ORDEN TRABAJO Y PRODUCCION",
+      "candidates": [
+        "PATRICIO LUZURIAGA"
+      ]
+    },
+    {
+      "id": "8380",
+      "list": "2-12",
+      "party": "JUNTOS AL PROGRESO",
+      "candidates": [
+        "PEDRO LEOPOLDO QUITO ORELLANA"
+      ]
+    },
+    {
+      "id": "11992",
+      "list": "6-23",
+      "party": "SUMANDO MAS DESARROLLO",
+      "candidates": [
+        "GINA ARMIJOS"
+      ]
+    },
+    {
+      "id": "10630",
+      "list": "8",
+      "party": "PARTIDO AVANZA",
+      "candidates": [
+        "MELIDA RODRIGUEZ"
+      ]
+    },
+    {
+      "id": "9471",
+      "list": "62",
+      "party": "MOVIMIENTO CONVOCATORIA POR LA UNIDAD PROVINCIAL",
+      "candidates": [
+        "FRANCISCO ARSECIO AZUERO"
+      ]
+    }
+  ],
+  "council-rural": [
+    {
+      "id": "12261",
+      "list": "1-4-20-61",
+      "party": "ORGULLOSAMENTE LOJANOS ORDEN TRABAJO Y PRODUCCION",
+      "members": [
+        [
+          "JIMMY LUZURIAGA",
+          "STACY LAPO"
+        ]
+      ]
+    },
+    {
+      "id": "8127",
+      "list": "2-12",
+      "party": "JUNTOS AL PROGRESO",
+      "members": [
+        [
+          "EDWIN HERMEL PAUCAR LAPO",
+          "JARITZA JANALETH QUISHPE CALVA"
+        ]
+      ]
+    },
+    {
+      "id": "11382",
+      "list": "8",
+      "party": "PARTIDO AVANZA",
+      "members": [
+        [
+          "JOSE CHAMBA PAUCAR",
+          "CRISTHELL RODRIGUEZ PALACIOS"
+        ]
+      ]
+    }
+  ],
+  "council": [
+    {
+      "id": "11102",
+      "list": "1-4-20-61",
+      "party": "ORGULLOSAMENTE LOJANOS ORDEN TRABAJO Y PRODUCCION",
+      "members": [
+        [
+          "JESSICA CASTILLO TORRES",
+          "ALFREDO LAPO GARRIDO"
+        ],
+        [
+          "TOMAS BUSTAMANTE",
+          "GENESIS SARAY VELEZ MORENO"
+        ],
+        [
+          "PAOLA LILIANA CHAMBA TORRES",
+          "MANUEL SACAPI"
+        ],
+        [
+          "DAVID CORREA OVIEDO",
+          "GABRIELA RAMOS TORRES"
+        ]
+      ]
+    },
+    {
+      "id": "8092",
+      "list": "2-12",
+      "party": "JUNTOS AL PROGRESO",
+      "members": [
+        [
+          "MARILYN JARAMILLO",
+          "MORENO HIDALGO JOSE FERNANDO"
+        ],
+        [
+          "JUAN XAVIER ULLAGUARI CORDERO",
+          "PAUCAR JARAMILLO SAIRA"
+        ],
+        [
+          "LAURA SALAS CHAMORRO",
+          "SILVERIO ELIAN"
+        ],
+        [
+          "ANDERSON PALADINES SUIN",
+          "TAMAYO BARRIONUEVO INGRID"
+        ]
+      ]
+    }
+  ],
+  "parish": {
+    "2085": [
+      {
+        "id": "4452",
+        "list": "1",
+        "party": "MOVIMIENTO CENTRO DEMOCRÁTICO",
+        "members": [
+          [
+            "JOHANA MORENO",
+            "SILVIO ARMIJOS"
+          ],
+          [
+            "DOMINGO HERIBERTO ACARO",
+            "JACKELINE SARANGO"
+          ],
+          [
+            "MARLENI MARIXA PARDO MONTALVAN",
+            "DAMIAN EMILIANO MORENO SARANGO"
+          ],
+          [
+            "DAVID MORENO",
+            "KARLA VERONICA JAYA GUTIERREZ"
+          ],
+          [
+            "MIREYA MAGALI MORENO VALLE",
+            "FRANCISCO JOSE MORENO MORENO"
+          ]
+        ]
+      },
+      {
+        "id": "8190",
+        "list": "2-12",
+        "party": "JUNTOS AL PROGRESO",
+        "members": [
+          [
+            "ERIKA DAYANA VARGAS VALAREZO",
+            "MANUEL ALBARITO VARGAS RIOS"
+          ],
+          [
+            "MANUEL ALONSO VERA RIOS",
+            "MAURA ALEJANDRA RIOS SANCHEZ"
+          ],
+          [
+            "JULIA TERESA CELI LOAIZA",
+            "TUESMAN IVAN CELI LOAIZA"
+          ],
+          [
+            "ALEX GABRIEL MORENO VALLE",
+            "SAYRA MILENA SOLANO CASTILLO"
+          ],
+          [
+            "DENIS JANINA CASTILLO CHAMBA",
+            "DALTON LUIS CASTILLO CORREA"
+          ]
+        ]
+      },
+      {
+        "id": "11402",
+        "list": "8",
+        "party": "PARTIDO AVANZA",
+        "members": [
+          [
+            "JOSE SOLANO VALLE",
+            "NARCIZA VANEGAS LEMA"
+          ],
+          [
+            "EDILMA MORENO SARANGO",
+            "SANTOS JAYA HERRERA"
+          ],
+          [
+            "DANNES MORENO CARPIO",
+            "CARMEN JAYA GUTIERREZ"
+          ],
+          [
+            "MARIA FERNANDA VERA",
+            "RONY RIOS CONDOY"
+          ],
+          [
+            "CESAR MORENO CAMPOVERDE",
+            "FANNY SOLANO VALLE"
+          ]
+        ]
+      },
+      {
+        "id": "9766",
+        "list": "62",
+        "party": "MOVIMIENTO CONVOCATORIA POR LA UNIDAD PROVINCIAL",
+        "members": [
+          [
+            "VIRGILIO PATRICIO VALLE",
+            "TANIA GERMANIA MORENO ACARO"
+          ],
+          [
+            "CARMEN LEONOR CARPIO VERA",
+            "ROBIN LUIS SARANGO MAZA"
+          ],
+          [
+            "JOSE HELEODORO RIOS ARMIJOS",
+            "ROCIO NARCISA VALLE TAMAYO"
+          ],
+          [
+            "JESICA JASMIN LUNA JAYA",
+            "COSME RUPERTO PARDO OCHOA"
+          ],
+          [
+            "ALEX JAVIER JUMBO PARDO",
+            "JUANA AMALIA ROBLES GONZAGA"
+          ]
+        ]
+      }
+    ],
+    "2145": [
+      {
+        "id": "4202",
+        "list": "1",
+        "party": "MOVIMIENTO CENTRO DEMOCRÁTICO",
+        "members": [
+          [
+            "LEONSO PAUCAR RIOS",
+            "ALEJANDRA GUADALUPE ALVARADO"
+          ],
+          [
+            "YESSENIA ELIZABETH CELI",
+            "JOSE MIGUEL CALVA SILVERIO"
+          ],
+          [
+            "TELMO PAUCAR",
+            "ROCIO MARIBEL SARANGO PAUCAR"
+          ],
+          [
+            "NATHALY GABRIELA ARAUJO",
+            "JUAN JOSE SARANGO LAPO"
+          ],
+          [
+            "OSMAN VICENTE CALVA",
+            "MARIA SOLEDAD AJILA DUARTE"
+          ]
+        ]
+      },
+      {
+        "id": "8134",
+        "list": "2-12",
+        "party": "JUNTOS AL PROGRESO",
+        "members": [
+          [
+            "NIXON SALUSTINO PAUCAR SALAS",
+            "SARANGO DIANA MARIBEL"
+          ],
+          [
+            "MARIA MERCEDES PAUCAR RIVERA",
+            "SARANGO CALVA WILSON EDILBERTO"
+          ],
+          [
+            "JOSE ALEJANDRO JIMENEZ VIÑAN",
+            "PAUCAR CALVA LUZ MARIA"
+          ],
+          [
+            "LESLY ASTRID CALVA SARANGO",
+            "PAUCAR JIMENEZ CRISTIAN"
+          ],
+          [
+            "BYRON FABIAN CALVA PAUCAR",
+            "CHAMBA BARRERA ROSA AMALIA"
+          ]
+        ]
+      },
+      {
+        "id": "11390",
+        "list": "8",
+        "party": "PARTIDO AVANZA",
+        "members": [
+          [
+            "SENELIA VEGA RUEDA",
+            "ROBERTH QUISHPE SARANGO"
+          ],
+          [
+            "MANUEL PAUCAR JARA",
+            "ALANYS SOLANO SALAS"
+          ],
+          [
+            "MARIA JIMENEZ VIÑAN",
+            "JIMY SARANGO LAPO"
+          ],
+          [
+            "CARLOS CALVA CALVA",
+            "ROSA SOLANO GARCIA"
+          ],
+          [
+            "CLAUDIA CUEVA QUIZHPE",
+            "DALTON CHALACO ALVARADO"
+          ]
+        ]
+      },
+      {
+        "id": "9789",
+        "list": "62",
+        "party": "MOVIMIENTO CONVOCATORIA POR LA UNIDAD PROVINCIAL",
+        "members": [
+          [
+            "LAURA VERONICA VEGA ABAD",
+            "FELICIANO PAUCAR LAPO"
+          ],
+          [
+            "FREDY EDUARDO QUISHPE QUISHPE",
+            "LIDA ESPAÑA PEREZ JARAMILLO"
+          ],
+          [
+            "MARYURI ALEXANDRA LAPO CALVA",
+            "EDWIN ALEX SARANGO SALDIVAR"
+          ],
+          [
+            "STALIN JOSE CALVA CALVA",
+            "DOMENICA ISABEL IÑAHUAZO SALAS"
+          ],
+          [
+            "LISBETH JASMIN CONDE SARANGO",
+            "FRANCISCO GONZALO SARANGO"
+          ]
+        ]
+      }
+    ],
+    "3265": [
+      {
+        "id": "4784",
+        "list": "1",
+        "party": "MOVIMIENTO CENTRO DEMOCRÁTICO",
+        "members": [
+          [
+            "GLORIA ATARIHUANA",
+            "ROMMEL OSWALDO ROSILLO ALVAREZ"
+          ],
+          [
+            "JAIRO RAMIRO SILVERIO VALLE",
+            "NILSA LISBETH RIVAS RAMOS"
+          ],
+          [
+            "ISABEL MASACHE ARMIJOS",
+            "SEGUNDO COLON RODRIGUEZ"
+          ],
+          [
+            "LUIS ESTUARDO PALACIOS",
+            "LIVIA ISABEL LOPEZ PALACIOS"
+          ],
+          [
+            "MARIA DOMENICA CALERO",
+            "BRAYAN STYWAR HIDALGO NOVILLO"
+          ]
+        ]
+      },
+      {
+        "id": "8167",
+        "list": "2-12",
+        "party": "JUNTOS AL PROGRESO",
+        "members": [
+          [
+            "GRETTY GARCIA JARAMILLO",
+            "VALLE CORNEJO CARLOS VINICIO"
+          ],
+          [
+            "AMILCAR ALEXANDER TORRES ALAMA",
+            "JARAMILLO MORA MARILYN"
+          ],
+          [
+            "LUISA DELMIRA MENDOZA AJILA",
+            "SOLANO LENIN ROLANDO"
+          ],
+          [
+            "WALTER COLON PAUCAR ESCOBAR",
+            "SALAZAR PEDREROS LUZ ADELA"
+          ],
+          [
+            "SELENA ANABEL PACHECO LAPO",
+            "SARANGO RODRIGUEZ ANTHONY"
+          ]
+        ]
+      },
+      {
+        "id": "745",
+        "list": "4",
+        "party": "MOVIMIENTO PUEBLO IGUALDAD DEMOCRACIA \"PID\"",
+        "members": [
+          [
+            "DONNY MORA SALAS",
+            "LEONELA CASTILLO SALAS"
+          ],
+          [
+            "KATHERINE TORRES POMA",
+            "CARLOS JIMENEZ GUARNIZO"
+          ],
+          [
+            "NEY SARANGO SOLANO",
+            "ROSA AJILA AJILA"
+          ],
+          [
+            "LUCIA NOVILLO AGILA",
+            "JORGE ALAMA SILVESTRE"
+          ],
+          [
+            "JONATHAN VARGAS JIMENEZ",
+            "MARIA POMA VALLE"
+          ]
+        ]
+      },
+      {
+        "id": "11446",
+        "list": "8",
+        "party": "PARTIDO AVANZA",
+        "members": [
+          [
+            "SANDRA VARGAS VALLE",
+            "STALIN SARANGO SANTOS"
+          ],
+          [
+            "JENRRY JAYA MASACHE",
+            "GLORIA VALLE CAMPOVERDE"
+          ],
+          [
+            "GRACIELA SOLANO MATAILO",
+            "SANTOS SOLANO MATAILO"
+          ],
+          [
+            "HERNAN CONDE ESCOBAR",
+            "MARIANITA SAAVEDRA CHAMBA"
+          ],
+          [
+            "ANDREA SOLANO BARRAGAN",
+            "SEGUNDO MANUEL JIMENEZ"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "process": "140",
+  "province": "11",
+  "canton": "325",
+  "records": [
+    {
+      "id": "11065",
+      "list": "1-4-20-61",
+      "party": "ORGULLOSAMENTE LOJANOS ORDEN TRABAJO Y PRODUCCION",
+      "source": "https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/11065?partido=ORGULLOSAMENTE+LOJANOS+ORDEN+TRABAJO+Y+PRODUCCION&lista=1-4-20-61&dignidad=ALCALDE&codigoDignidad=4&ambito=C&origen=inicio&provincia=11&canton=325",
+      "scope": "mayor",
+      "expected": 1,
+      "logo": "not_verified",
+      "portraits": [],
+      "missing": [
+        {
+          "rank": 1,
+          "role": "principal",
+          "name": "PATRICIO LUZURIAGA",
+          "reason": "profile_unavailable"
+        }
+      ]
+    },
+    {
+      "id": "8380",
+      "list": "2-12",
+      "party": "JUNTOS AL PROGRESO",
+      "source": "https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/8380?partido=JUNTOS+AL+PROGRESO&lista=2-12&dignidad=ALCALDE&codigoDignidad=4&ambito=C&origen=inicio&provincia=11&canton=325",
+      "scope": "mayor",
+      "expected": 1,
+      "logo": "not_verified",
+      "portraits": [],
+      "missing": [
+        {
+          "rank": 1,
+          "role": "principal",
+          "name": "PEDRO LEOPOLDO QUITO ORELLANA",
+          "reason": "profile_unavailable"
+        }
+      ]
+    },
+    {
+      "id": "11992",
+      "list": "6-23",
+      "party": "SUMANDO MAS DESARROLLO",
+      "source": "https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/11992?partido=SUMANDO+MAS+DESARROLLO&lista=6-23&dignidad=ALCALDE&codigoDignidad=4&ambito=C&origen=inicio&provincia=11&canton=325",
+      "scope": "mayor",
+      "expected": 1,
+      "logo": "not_verified",
+      "portraits": [
+        {
+          "rank": 1,
+          "role": "principal",
+          "name": "GINA ARMIJOS",
+          "sourceName": "ARMIJOS CHAMBA GINA ALEXANDRA",
+          "file": "11992-1.jpg",
+          "sha256": "6b422c24fe96abaabaae92ec456fd2edd8abe8b8b96e6cd05f6b6fb7caf3bfb2",
+          "slot": 1
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "10630",
+      "list": "8",
+      "party": "PARTIDO AVANZA",
+      "source": "https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/10630?partido=PARTIDO+AVANZA&lista=8&dignidad=ALCALDE&codigoDignidad=4&ambito=C&origen=inicio&provincia=11&canton=325",
+      "scope": "mayor",
+      "expected": 1,
+      "logo": "not_verified",
+      "portraits": [],
+      "missing": [
+        {
+          "rank": 1,
+          "role": "principal",
+          "name": "MELIDA RODRIGUEZ",
+          "reason": "profile_unavailable"
+        }
+      ]
+    },
+    {
+      "id": "9471",
+      "list": "62",
+      "party": "MOVIMIENTO CONVOCATORIA POR LA UNIDAD PROVINCIAL",
+      "source": "https://votoinformado.cne.gob.ec/voto-informado/candidatos/140/9471?partido=MOVIMIENTO+CONVOCATORIA+POR+LA+UNIDAD+PROVINCIAL&lista=62&dignidad=ALCALDE&codigoDignidad=4&ambito=C&origen=inicio&provincia=11&canton=325",
+      "scope": "mayor",
+      "expected": 1,
+      "logo": "not_verified",
+      "portraits": [],
+      "missing": [
+        {
+          "rank": 1,
+          "role": "principal",
+          "name": "FRANCISCO ARSECIO AZUERO",
+          "reason": "profile_unavailable"
+        }
+      ]
+    }
+  ]
+}

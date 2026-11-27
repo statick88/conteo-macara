@@ -1,0 +1,320 @@
+{
+  "event": "seccionales-cpccs-2027",
+  "cutoff": "2026-10-14",
+  "sha256": "ad63a088ed00b445fa6bd4eea4c98581d34f1e079231a93e0309aed9676eac58",
+  "province": "11",
+  "cantons": [
+    {
+      "id": "325",
+      "name": "MACARA",
+      "parishes": [
+        {
+          "id": "5385",
+          "name": "GRAL.ELOY ALFARO",
+          "precincts": [
+            {
+              "id": "2360",
+              "name": "EGB JHON F KENNEDY",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "F",
+                  "number": 2
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2085",
+          "name": "LA RAMA",
+          "precincts": [
+            {
+              "id": "2361",
+              "name": "CANCHA DE USO MÚLTIPLE",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2145",
+          "name": "LA VICTORIA",
+          "precincts": [
+            {
+              "id": "2586",
+              "name": "EGB TORIBIO MORA",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "F",
+                  "number": 2
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5680",
+          "name": "MACARA",
+          "precincts": [
+            {
+              "id": "2359",
+              "name": "EGB CORONEL MIGUEL ÁNGEL ESTRELLA",
+              "zone": {
+                "id": "2",
+                "name": "ALGODONAL"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "id": "6089",
+              "name": "UE DEL MILENIO 5 DE JUNIO",
+              "zone": {
+                "id": "1",
+                "name": "MACARA"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 14
+                },
+                {
+                  "series": "F",
+                  "number": 15
+                },
+                {
+                  "series": "F",
+                  "number": 16
+                },
+                {
+                  "series": "F",
+                  "number": 17
+                },
+                {
+                  "series": "M",
+                  "number": 14
+                },
+                {
+                  "series": "M",
+                  "number": 15
+                },
+                {
+                  "series": "M",
+                  "number": 16
+                },
+                {
+                  "series": "M",
+                  "number": 17
+                }
+              ]
+            },
+            {
+              "id": "1075",
+              "name": "UEF MARISTA MACARÁ",
+              "zone": {
+                "id": "1",
+                "name": "MACARA"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "F",
+                  "number": 2
+                },
+                {
+                  "series": "F",
+                  "number": 3
+                },
+                {
+                  "series": "F",
+                  "number": 4
+                },
+                {
+                  "series": "F",
+                  "number": 5
+                },
+                {
+                  "series": "F",
+                  "number": 6
+                },
+                {
+                  "series": "F",
+                  "number": 7
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 2
+                },
+                {
+                  "series": "M",
+                  "number": 3
+                },
+                {
+                  "series": "M",
+                  "number": 4
+                },
+                {
+                  "series": "M",
+                  "number": 5
+                },
+                {
+                  "series": "M",
+                  "number": 6
+                },
+                {
+                  "series": "M",
+                  "number": 7
+                }
+              ]
+            },
+            {
+              "id": "1074",
+              "name": "UEF SANTA MARIANA DE JESÚS",
+              "zone": {
+                "id": "1",
+                "name": "MACARA"
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 8
+                },
+                {
+                  "series": "F",
+                  "number": 9
+                },
+                {
+                  "series": "F",
+                  "number": 10
+                },
+                {
+                  "series": "F",
+                  "number": 11
+                },
+                {
+                  "series": "F",
+                  "number": 12
+                },
+                {
+                  "series": "F",
+                  "number": 13
+                },
+                {
+                  "series": "M",
+                  "number": 8
+                },
+                {
+                  "series": "M",
+                  "number": 9
+                },
+                {
+                  "series": "M",
+                  "number": 10
+                },
+                {
+                  "series": "M",
+                  "number": 11
+                },
+                {
+                  "series": "M",
+                  "number": 12
+                },
+                {
+                  "series": "M",
+                  "number": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3265",
+          "name": "SABIANGO",
+          "precincts": [
+            {
+              "id": "2566",
+              "name": "UE REVERENDO JORGE SÁNCHEZ MORENO",
+              "zone": {
+                "id": "0",
+                "name": ""
+              },
+              "boards": [
+                {
+                  "series": "F",
+                  "number": 1
+                },
+                {
+                  "series": "M",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
